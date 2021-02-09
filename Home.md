@@ -1,4 +1,6 @@
 
+SCREENSHOTS
+![](https://github.com/clairendo4/KDM-ICP3/tree/main/screenshots)
 
 DESCRIBTION
 For this ICP, I made use of the spacy library for my triples extraction as well as knowledge graph for better
@@ -6,7 +8,7 @@ view and understanding. for the second part of the ICP, the nltk wordnet library
 tasks demanded so i basically just ran the codes for each lexical relation
 
 **OBJECTIVE**
-the objective of this ICP is to perform triple information extraction using any python library and
+The objective of this ICP is to perform triple information extraction using any python library and
 also perform lexical relations like hyponym,hypernym,meronym,holonym and entailment using nltk
 wordnet library.
 

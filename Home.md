@@ -21,6 +21,14 @@ which has to do with the object,subject and predicate and also how to plot a kno
 graph is another way of storing data that resulted from information extraction. Lastly i learned
 how to use wordnet and lexical relations and their meanings
 
+**summary explanation of code for triplet extraction**
+I started by importing  dependencies
+For each sentence, used spaCy to figure out what kind of word is every word in that sentence: is it a subject, an object, a predicate and so on
+Use the information obtained form previous step to figure out where in the triple we should put a word
+Finally build the triples
+last step i build and showed the knowledge graph
+I discovered that it is likely that i might not obtain one graph , but several, disconnected graphs of various size and this can be because of the
+
 **CHALLENGES FACED**
 for this ICP, i faced challenges during triple extraction as the first code i used would produce
 the results for some sentences and ignore others but i was able to do more research and improved my 

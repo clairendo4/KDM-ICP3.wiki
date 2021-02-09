@@ -36,3 +36,5 @@ code to be able to define the object,subject and predicate in each of my sentenc
 
 
 LINK TO VIDEO PRESENTATION
+
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c950ff3a-93b4-427e-88ac-acca003ca586

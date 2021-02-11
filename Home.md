@@ -1,4 +1,3 @@
-![picture1](https://github.com/clairendo4/KDM-ICP3/blob/main/screenshots/1.png)
 SCREENSHOTS
 ![](https://github.com/clairendo4/KDM-ICP3/tree/main/screenshots)
 
